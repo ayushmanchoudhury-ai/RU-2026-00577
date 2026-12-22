@@ -1,0 +1,6 @@
+PRACTICAL 3
+Unit 3 – CSS: Responsive Student Information Card
+
+Requirements: Display student name, photograph and course details; apply background colours, fonts, borders and spacing; demonstrate the CSS Box Model; use Flexbox or CSS Grid; add a hover effect; use a media query for responsive layout.
+
+Files: index.html (structure), style.css (design), script.js (interactivity).

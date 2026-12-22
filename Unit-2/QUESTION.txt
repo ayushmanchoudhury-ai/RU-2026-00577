@@ -1,0 +1,6 @@
+PRACTICAL 2
+Unit 2 – HTML5 Web Page Development: Online Event Registration Page
+
+Requirements: Add an event heading and description; fields for participant name, email, phone number and date of birth; category selection; terms checkbox; Submit and Reset buttons; use suitable input types, labels and required validation.
+
+Files: index.html (structure), style.css (design), script.js (interactivity).

@@ -1,0 +1,6 @@
+PRACTICAL 1
+Unit 1 – HTML Fundamentals: Create a Basic Personal Profile Webpage
+
+Requirements: Add a page title and main heading with your name; write a paragraph describing yourself; show three educational qualifications in an ordered list; demonstrate bold, italic and underline formatting; include an HTML comment and valid HTML document structure.
+
+Files: index.html (structure), style.css (design), script.js (interactivity).

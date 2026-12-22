@@ -1,0 +1,6 @@
+PRACTICAL 4
+Unit 4 – JavaScript Fundamentals: Interactive Simple Calculator
+
+Requirements: Accept two numbers; provide addition, subtraction, multiplication and division buttons; use separate JavaScript functions; prevent division by zero with a conditional; use addEventListener() for clicks; display the result using DOM methods.
+
+Files: index.html (structure), style.css (design), script.js (interactivity).

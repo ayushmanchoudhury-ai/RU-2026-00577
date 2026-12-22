@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px 16px;
+    background: #eef3f9;
+    font-family: Arial, sans-serif;
+    color: #1d2c42;
+}
+
+.wrap {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 16px 45px #19365a18;
+}
+
+.hero {
+    padding: 36px 42px;
+    background: linear-gradient(120deg, #152d54, #236c91);
+    color: white;
+}
+
+.pill {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    background: #ffffff20;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin: 23px 0 8px;
+}
+
+.hero h1 span {
+    color: #76e2cf;
+}
+
+.hero p {
+    line-height: 1.6;
+    max-width: 620px;
+    color: #e0edf8;
+}
+
+.meta {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+form {
+    padding: 32px 42px;
+}
+
+h2 {
+    margin: 0 0 22px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #40516a;
+}
+
+input:not([type="radio"]):not([type="checkbox"]) {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    border: 1px solid #d5deea;
+    border-radius: 9px;
+    font: 14px Arial;
+}
+
+fieldset {
+    border: 1px solid #dce4ef;
+    border-radius: 12px;
+    margin: 24px 0;
+    padding: 16px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 18px 4px 0;
+    font-weight: normal;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: normal;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+button {
+    border: 0;
+    background: #176c83;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reset {
+    background: #e9eef5;
+    color: #334155;
+}
+
+#message {
+    color: #087a58;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #f5f8fc;
+    padding: 17px;
+    color: #738198;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .hero,
+    form {
+        padding: 26px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .meta {
+        gap: 10px;
+    }
+
+    .choice {
+        display: flex;
+    }
+}

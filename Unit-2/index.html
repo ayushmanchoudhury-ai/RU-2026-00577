@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2027 Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="wrap">
+        <section class="hero">
+            <span class="pill">CAMPUS EVENT | REGISTRATION OPEN</span>
+            <h1>TechFest <span>2027</span></h1>
+            <p>
+                A day of ideas, innovation, coding and creativity. Join fellow students
+                for exciting challenges and learning.
+            </p>
+            <div class="meta">
+                <span>📍 Rungta Campus, Bhilai</span>
+                <span>🗓 18 February 2027</span>
+            </div>
+        </section>
+
+        <!-- Registration form with HTML5 input validation -->
+        <form id="regForm">
+            <h2>Participant Details</h2>
+            <div class="grid">
+                <label for="name">Full Name
+                    <input id="name" name="name" type="text" placeholder="Enter your name" required>
+                </label>
+                <label for="email">Email Address
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                </label>
+                <label for="phone">Phone Number
+                    <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required>
+                </label>
+                <label for="dob">Date of Birth
+                    <input id="dob" name="dob" type="date" required>
+                </label>
+            </div>
+
+            <fieldset>
+                <legend>Choose Your Event Category</legend>
+                <label class="choice">
+                    <input type="radio" name="category" value="Coding Challenge" required>
+                    Coding Challenge
+                </label>
+                <label class="choice">
+                    <input type="radio" name="category" value="Web Design">
+                    Web Design
+                </label>
+                <label class="choice">
+                    <input type="radio" name="category" value="Tech Quiz">
+                    Tech Quiz
+                </label>
+            </fieldset>
+
+            <label class="terms">
+                <input type="checkbox" id="terms" required>
+                I agree to the event terms and conditions.
+            </label>
+
+            <div class="actions">
+                <button type="submit">Submit Registration</button>
+                <button class="reset" type="reset">Reset</button>
+            </div>
+            <p id="message" role="status"></p>
+        </form>
+
+        <footer>TechFest 2027 | Learn | Build | Connect</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

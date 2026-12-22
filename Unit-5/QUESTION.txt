@@ -1,0 +1,7 @@
+PRACTICAL 5
+Unit 5 – Web Hosting and Deployment: Personal Portfolio Website
+
+Requirements: Create a portfolio using HTML and CSS; include About Me, Education, Skills and Contact sections; organize files in folders; create a GitHub repository; upload files using Git or GitHub; deploy using GitHub Pages; test the published website.
+
+Files: index.html (structure), style.css (design), script.js (interactivity).
+Deployment note: This package contains the ready-to-upload website. GitHub repository creation and GitHub Pages publishing require the student to sign in and complete the steps in DEPLOYMENT.md.

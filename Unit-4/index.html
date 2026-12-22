@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator">
+        <div class="top">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="name">QUICK CALC</span>
+        </div>
+
+        <p class="eyebrow">JAVASCRIPT PRACTICAL</p>
+        <h1>Simple Calculator</h1>
+        <p class="sub">Enter two values and choose an operation.</p>
+
+        <label for="num1">First Number</label>
+        <input id="num1" type="number" placeholder="e.g. 24">
+
+        <label for="num2">Second Number</label>
+        <input id="num2" type="number" placeholder="e.g. 6">
+
+        <div class="buttons">
+            <button type="button" data-op="add">+ Add</button>
+            <button type="button" data-op="subtract">- Subtract</button>
+            <button type="button" data-op="multiply">× Multiply</button>
+            <button type="button" data-op="divide">÷ Divide</button>
+        </div>
+
+        <section class="result">
+            <small>RESULT</small>
+            <output id="result">Your answer appears here</output>
+        </section>
+        <p id="error" role="status"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
